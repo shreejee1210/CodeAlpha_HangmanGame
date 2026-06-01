@@ -26,6 +26,10 @@ while attempts > 0:
         break
 
     guess = input("Enter a letter: ").lower()
+    
+    if len(guess) != 1 or not guess.isalpha():
+        print("Please enter a single alphabet.")
+        continue
 
     if guess in guessed_letters:
         print("You already guessed that letter!")
